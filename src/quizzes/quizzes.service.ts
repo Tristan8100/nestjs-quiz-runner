@@ -78,7 +78,7 @@ export class QuizzesService {
     id: string,
     dto: UpdateQuizDto,
   ): Promise<QuizDocument> {
-    const quiz = await this.findOneQuiz(userId, id);
+    const quiz = await this.findOneQuiz(id, userId);
     const updates = this.normalizeUpdatePayload(dto);
 
     Object.assign(quiz, updates);
