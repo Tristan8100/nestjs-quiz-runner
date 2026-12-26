@@ -4,6 +4,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
 import { AuthModule } from './auth/auth.module';
 import { QuizzesModule } from './quizzes/quizzes.module';
+import { DeviceSessionModule } from './device-session/device-session.module';
 
 @Module({
   imports: [
@@ -21,6 +22,7 @@ import { QuizzesModule } from './quizzes/quizzes.module';
 
     AuthModule,
     QuizzesModule,
+    DeviceSessionModule,
   ],
 })
 export class AppModule {}
